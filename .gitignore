@@ -1,0 +1,25 @@
+# Maven
+target/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+.DS_Store# Maven
+target/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+.DS_Store
+
+# Arquivo usado apenas como contexto local do Codex
+CONTEXT.md
+
+# Arquivo usado apenas como contexto local do Codex
+CONTEXT.md
